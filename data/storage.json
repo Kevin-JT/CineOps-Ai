@@ -1495,6 +1495,17 @@
       "popularity": 359.5619,
       "genres": [],
       "created_at": "2026-12-11T16:44:42.120727Z"
+    },
+    "1515392": {
+      "id": "1515392",
+      "title": "Bad Day",
+      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "media_type": "movie",
+      "release_date": "2026-12-11",
+      "rating": 6.5,
+      "popularity": 97.4239,
+      "genres": [],
+      "created_at": "2026-12-12T15:46:24.789509Z"
     }
   },
   "performance": []
