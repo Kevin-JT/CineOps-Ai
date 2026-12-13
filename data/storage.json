@@ -1506,6 +1506,17 @@
       "popularity": 97.4239,
       "genres": [],
       "created_at": "2026-12-12T15:46:24.789509Z"
+    },
+    "1389765": {
+      "id": "1389765",
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+      "media_type": "movie",
+      "release_date": "2026-12-14",
+      "rating": 8.1,
+      "popularity": 33.2384,
+      "genres": [],
+      "created_at": "2026-12-13T14:41:18.683008Z"
     }
   },
   "performance": []
