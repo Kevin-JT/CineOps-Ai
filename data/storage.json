@@ -1528,6 +1528,17 @@
       "popularity": 98.9949,
       "genres": [],
       "created_at": "2026-12-14T15:58:11.664414Z"
+    },
+    "1461490": {
+      "id": "1461490",
+      "title": "Hershey",
+      "overview": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton\u2019s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America\u2019s children in need.",
+      "media_type": "movie",
+      "release_date": "2026-11-25",
+      "rating": 9.1,
+      "popularity": 3.9784,
+      "genres": [],
+      "created_at": "2026-12-15T20:34:54.314098Z"
     }
   },
   "performance": []
