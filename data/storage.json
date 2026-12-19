@@ -1572,6 +1572,17 @@
       "popularity": 55.9694,
       "genres": [],
       "created_at": "2026-12-18T06:53:28.848737Z"
+    },
+    "940009": {
+      "id": "940009",
+      "title": "Ray Gunn",
+      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "media_type": "movie",
+      "release_date": "2026-12-02",
+      "rating": 7.92,
+      "popularity": 89.3376,
+      "genres": [],
+      "created_at": "2026-12-19T06:38:23.497087Z"
     }
   },
   "performance": []
