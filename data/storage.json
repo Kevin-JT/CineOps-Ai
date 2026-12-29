@@ -1660,6 +1660,17 @@
       "popularity": 80.8466,
       "genres": [],
       "created_at": "2026-12-28T08:28:50.516444Z"
+    },
+    "1585239": {
+      "id": "1585239",
+      "title": "Club Kid",
+      "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "media_type": "movie",
+      "release_date": "2026-11-04",
+      "rating": 7.8,
+      "popularity": 60.857,
+      "genres": [],
+      "created_at": "2026-12-29T08:35:39.784313Z"
     }
   },
   "performance": []
